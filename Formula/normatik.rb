@@ -1,18 +1,13 @@
 class Normatik < Formula
   desc "Command-line interface for the Normatik Public API"
   homepage "https://github.com/42BV/normatik-cli"
-  url "https://github.com/42BV/normatik-cli/archive/refs/tags/v1.12.0.tar.gz"
-  sha256 "f995d481a9989e69df39b6794f6c9a6bcda88829a66e084fa3844dbaead8a73b"
+  url "https://github.com/42BV/normatik-cli/archive/refs/tags/v1.12.1.tar.gz"
+  sha256 "a52de508d50e1ecef55c4572f1e07d37468295130eae65cd3a18dc73e486e51c"
   license "MIT"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/42BV/homebrew-tap/releases/download/normatik-1.12.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "786e4e7af2ee69249b71a20d2780f27cb504b8bc10fc717174ed2744cb1c94e0"
   end
 
   depends_on "go" => :build
