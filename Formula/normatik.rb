@@ -10,6 +10,11 @@ class Normatik < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/42BV/homebrew-tap/releases/download/normatik-1.12.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "b06ba9e7832dfd28568de80669d5ec85e3ffeafbbad8d4c78a239b8c7a81a7df"
+  end
+
   depends_on "go" => :build
 
   def install
